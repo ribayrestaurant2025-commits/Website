@@ -65,7 +65,7 @@ export default function Agency() {
     name: "",
     email: "",
     artistName: "",
-    genre: "",
+    phone: "",
     message: "",
   });
 
@@ -1069,29 +1069,29 @@ export default function Agency() {
                     </div>
                     <div>
                       <label className="block text-sm font-semibold text-gray-200 mb-2">
-                        Primary Genre *
+                        Phone Number *
                       </label>
                       <Input
+                        type="tel"
                         required
-                        value={formData.genre}
+                        value={formData.phone}
                         onChange={(e) =>
                           setFormData((prev) => ({
                             ...prev,
-                            genre: e.target.value,
+                            phone: e.target.value,
                           }))
                         }
                         className="bg-white/5 border-white/20 text-white placeholder-gray-400 focus:border-cyan-400 focus:ring-cyan-400/50"
-                        placeholder="e.g. Progressive House, Techno"
+                        placeholder="+1 (555) 123-4567"
                       />
                     </div>
                   </div>
 
                   <div>
                     <label className="block text-sm font-semibold text-gray-200 mb-2">
-                      Tell Us About Yourself *
+                      Tell Us About Yourself
                     </label>
                     <Textarea
-                      required
                       rows={6}
                       value={formData.message}
                       onChange={(e) =>
