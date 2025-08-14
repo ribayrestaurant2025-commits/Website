@@ -917,6 +917,77 @@ export default function Agency() {
             ))}
           </div>
 
+          {/* Legendary Text Block */}
+          <div className="max-w-6xl mx-auto mb-16">
+            <Card className="bg-gradient-to-br from-black/80 via-gray-900/90 to-black/80 backdrop-blur-xl border border-cyan-400/20 shadow-2xl shadow-cyan-500/10 overflow-hidden relative">
+              {/* Animated background elements */}
+              <div className="absolute inset-0 overflow-hidden">
+                <div className="absolute top-10 left-10 w-32 h-32 bg-gradient-to-br from-cyan-500/20 to-purple-500/20 rounded-full blur-xl animate-pulse"></div>
+                <div className="absolute bottom-10 right-10 w-40 h-40 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-full blur-xl animate-pulse" style={{ animationDelay: '1s' }}></div>
+                <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-gradient-to-br from-cyan-400/10 to-purple-400/10 rounded-full blur-2xl"></div>
+              </div>
+
+              {/* Glowing border effect */}
+              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/30 via-purple-500/30 to-pink-500/30 p-[1px] rounded-lg">
+                <div className="w-full h-full bg-gradient-to-br from-black/90 via-gray-900/95 to-black/90 rounded-lg"></div>
+              </div>
+
+              <CardContent className="relative p-8 lg:p-12 text-center">
+                <div className="space-y-6">
+                  {/* Main Header */}
+                  <h2 className="text-4xl lg:text-6xl font-bold bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400 bg-clip-text text-transparent leading-tight">
+                    We don't just book gigs - we create legends!
+                  </h2>
+
+                  {/* Decorative elements */}
+                  <div className="flex items-center justify-center space-x-4 my-8">
+                    <div className="w-16 h-[2px] bg-gradient-to-r from-transparent to-cyan-400"></div>
+                    <div className="w-4 h-4 bg-gradient-to-br from-cyan-400 to-purple-500 rounded-full animate-spin"></div>
+                    <div className="w-24 h-[2px] bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400"></div>
+                    <div className="w-4 h-4 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full animate-spin" style={{ animationDirection: 'reverse', animationDelay: '0.5s' }}></div>
+                    <div className="w-16 h-[2px] bg-gradient-to-r from-pink-400 to-transparent"></div>
+                  </div>
+
+                  {/* Content Text */}
+                  <div className="max-w-4xl mx-auto text-gray-200 text-lg lg:text-xl leading-relaxed space-y-6">
+                    <p className="group">
+                      <span className="inline-block transform group-hover:scale-105 transition-transform duration-300">
+                        <strong className="text-cyan-400 font-bold">RANDOBA</strong> is more than booking and gig hunting. We guide DJs from their first local sets to headlining major festivals.
+                      </span>
+                    </p>
+
+                    <p className="group">
+                      <span className="inline-block transform group-hover:scale-105 transition-transform duration-300">
+                        Struggling to break into bigger stages? We connect you to <strong className="text-purple-400">prestigious clubs, festivals, and premium events</strong> where top-tier artists perform.
+                      </span>
+                    </p>
+
+                    <p className="group">
+                      <span className="inline-block transform group-hover:scale-105 transition-transform duration-300">
+                        Your tracks aren't getting noticed? We turn your style into a <strong className="text-pink-400">powerful brand</strong> and promote it across social media so you're seen and heard.
+                      </span>
+                    </p>
+
+                    <p className="group">
+                      <span className="inline-block transform group-hover:scale-105 transition-transform duration-300">
+                        No stable gigs or income? We take care of <strong className="text-cyan-400">booking, strategy, and full-scale artist management</strong> so your music brings both recognition and profit.
+                      </span>
+                    </p>
+                  </div>
+
+                  {/* Bottom accent */}
+                  <div className="pt-8">
+                    <div className="flex items-center justify-center space-x-2">
+                      <div className="w-2 h-2 bg-cyan-400 rounded-full animate-bounce"></div>
+                      <div className="w-2 h-2 bg-purple-400 rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
+                      <div className="w-2 h-2 bg-pink-400 rounded-full animate-bounce" style={{ animationDelay: '0.4s' }}></div>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
           {/* Partnership Request Form */}
           <div className="max-w-4xl mx-auto">
             <Card className="bg-white/5 backdrop-blur-sm border border-white/10 shadow-2xl shadow-black/50 overflow-hidden">
