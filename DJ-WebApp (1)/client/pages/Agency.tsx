@@ -40,6 +40,10 @@ import {
   Headphones,
   Volume2,
   Mic,
+  Sparkles,
+  Handshake,
+  Palette,
+  LifeBuoy,
 } from "lucide-react";
 
 interface CalendarEvent {
@@ -222,19 +226,19 @@ export default function Agency() {
       title: "Your Art is Our Priority",
       description:
         "We create conditions that help artists grow, expand their reach, and achieve career goals faster.",
-      icon: TrendingUp,
+      icon: Sparkles,
     },
     {
       title: "Open Partnership",
       description:
         "Clear terms and honest agreements so you always know where you stand.",
-      icon: Globe,
+      icon: Handshake,
     },
     {
       title: "Creative Collaborations",
       description:
         "Work with top musicians and labels to create unique content and unforgettable performances.",
-      icon: Heart,
+      icon: Palette,
     },
     {
       title: "Your Music, Your Vision",
@@ -252,7 +256,7 @@ export default function Agency() {
       title: "Reliable Support",
       description:
         "We're with you at every step - from negotiations to stepping on stage.",
-      icon: Award,
+      icon: LifeBuoy,
     },
   ];
 
