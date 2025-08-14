@@ -998,8 +998,13 @@ export default function Agency() {
                     Join the RANDOBA Family
                   </h3>
                   <p className="text-xl opacity-90">
-                    Ready to take your career to the next level? Let's create
-                    something extraordinary together.
+                    <p>
+                      Looking for bigger stages, higher fees, and
+                      greater recognition?{" "}
+                    </p>
+                    <p>
+                      Apply now - and receive your custom career growth
+                    </p>
                   </p>
                 </div>
               </div>
