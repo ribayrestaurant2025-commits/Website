@@ -825,8 +825,7 @@ export default function Agency() {
                             Book Artist
                           </Button>
                           <Button
-                            variant="outline"
-                            className="border-cyan-400/30 text-cyan-400 hover:bg-cyan-400/10 hover:border-cyan-400 font-semibold px-4 py-2"
+                            className="bg-gray-900 border border-gray-700 text-gray-300 hover:bg-white hover:text-gray-900 hover:border-white font-semibold px-4 py-2 transition-all duration-300"
                           >
                             <Users className="w-4 h-4 mr-2" />
                             Join Roster
