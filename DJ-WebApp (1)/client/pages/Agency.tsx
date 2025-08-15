@@ -729,9 +729,9 @@ export default function Agency() {
                 className="bg-black/90 backdrop-blur-xl border-white/10 overflow-hidden group hover:bg-black/95 transition-all duration-500"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
-                <div className="flex flex-col lg:flex-row min-h-[400px]">
+                <div className="flex flex-col lg:flex-row min-h-[280px]">
                   {/* Image Section */}
-                  <div className="relative lg:w-1/2 h-64 lg:h-auto">
+                  <div className="relative lg:w-1/3 h-48 lg:h-auto">
                     <img
                       src={artist.image}
                       alt={artist.name}
