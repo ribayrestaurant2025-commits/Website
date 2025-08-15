@@ -100,7 +100,7 @@ export default function Agency() {
       genre: "Progressive House",
       followers: "2.5M",
       image:
-        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F3283507611534baea0cc68af71a866b4?format=webp&width=800",
       description:
         "Chart-topping progressive house sensation with residencies at world's top clubs.",
       achievements: [
@@ -121,7 +121,7 @@ export default function Agency() {
       genre: "Bass / Dubstep",
       followers: "1.8M",
       image:
-        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F74674775b2ea452eac3becc85ecce77b?format=webp&width=800",
       description:
         "Underground bass legend pushing boundaries with innovative sound design.",
       achievements: [
@@ -142,7 +142,7 @@ export default function Agency() {
       genre: "Synthwave / Retrowave",
       followers: "3.2M",
       image:
-        "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2Fa7d80f9d0bf64468ac36a25f82e08b97?format=webp&width=800",
       description:
         "Retro-futuristic pioneer bringing 80s nostalgia to modern dance floors.",
       achievements: [
@@ -163,7 +163,7 @@ export default function Agency() {
       genre: "Techno / Minimal",
       followers: "1.5M",
       image:
-        "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F2445b17681b64f4a87f0f21e6fc70710?format=webp&width=800",
       description:
         "Berlin-based techno virtuoso crafting hypnotic journeys through sound.",
       achievements: [
@@ -184,7 +184,7 @@ export default function Agency() {
       genre: "Future Bass",
       followers: "2.1M",
       image:
-        "https://images.unsplash.com/photo-1601412436009-d964bd02edbc?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2Fd44c8d7caf054405be6d1ef50f72bd32?format=webp&width=800",
       description:
         "Melodic future bass artist creating emotional landscapes through music.",
       achievements: [
@@ -205,7 +205,7 @@ export default function Agency() {
       genre: "Cyberpunk / Industrial",
       followers: "900K",
       image:
-        "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F3283507611534baea0cc68af71a866b4?format=webp&width=800",
       description:
         "Cyberpunk visionary merging industrial beats with futuristic aesthetics.",
       achievements: [
