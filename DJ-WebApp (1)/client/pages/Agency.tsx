@@ -1001,7 +1001,7 @@ export default function Agency() {
                   <h3 className="text-3xl font-bold mb-4">
                     Join the RANDOBA Family
                   </h3>
-                  <p className="text-xl opacity-90">
+                  <div className="text-xl opacity-90">
                     <p>
                       Looking for bigger stages, higher fees, and
                       greater recognition?{" "}
@@ -1009,7 +1009,7 @@ export default function Agency() {
                     <p>
                       Apply now - and receive your custom career growth
                     </p>
-                  </p>
+                  </div>
                 </div>
               </div>
 
