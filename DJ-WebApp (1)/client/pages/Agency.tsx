@@ -747,7 +747,7 @@ export default function Agency() {
                   </div>
 
                   {/* Content Section */}
-                  <div className="lg:w-1/2 p-8 flex flex-col justify-between">
+                  <div className="lg:w-2/3 p-6 flex flex-col justify-between">
                     {/* Career Milestones Section */}
                     <div className="space-y-6">
                       <div>
