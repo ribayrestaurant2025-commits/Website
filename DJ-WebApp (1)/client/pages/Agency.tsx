@@ -759,6 +759,13 @@ export default function Agency() {
 
                   {/* Content Section */}
                   <div className="lg:w-2/3 p-6 flex flex-col justify-between">
+                    {/* Artist Description */}
+                    <div className="mb-6">
+                      <p className="text-gray-300 text-sm leading-relaxed">
+                        {artist.description}
+                      </p>
+                    </div>
+
                     {/* Career Milestones Section */}
                     <div className="space-y-6">
                       <div>
