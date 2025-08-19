@@ -390,10 +390,15 @@ export default function Support() {
                     <br />
                     <span className="text-white">Support Hub</span>
                   </h1>
-                  <p className="text-xl text-gray-200 max-w-lg leading-relaxed">
-                    Premium DJ equipment rental and expert technical support services. 
-                    Everything you need for flawless performances and unforgettable events.
-                  </p>
+                  <div className="text-xl text-gray-200 max-w-lg leading-relaxed">
+                    <p>
+                      RANDOBA is your technical production partner in
+                      Spain. Pristine sound, flawless lighting, high-end
+                      DJ setups, precise logistics, and tailored
+                      solutions at any scale. We'll get your event
+                      running at full power.
+                    </p>
+                  </div>
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-4">
