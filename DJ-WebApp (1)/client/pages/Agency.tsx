@@ -751,8 +751,8 @@ export default function Agency() {
                     {/* Career Milestones Section */}
                     <div className="space-y-6">
                       <div>
-                        <h2 className="text-3xl font-bold text-cyan-400 mb-2 tracking-wider">
-                          CAREER MILESTONES
+                        <h2 className="text-3xl font-bold text-cyan-400 mb-4 tracking-wider">
+                          ACHIEVEMENTS
                         </h2>
                         <div className="space-y-3">
                           {artist.achievements.map((achievement, idx) => (
