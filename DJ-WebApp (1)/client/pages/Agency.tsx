@@ -785,30 +785,8 @@ export default function Agency() {
                       </div>
                     </div>
 
-                    {/* About Section */}
-                    <div className="space-y-4 mt-8">
-                      <h3 className="text-xl font-bold text-cyan-400 tracking-wider">
-                        ABOUT THE ARTIST
-                      </h3>
-                      <p className="text-white text-sm leading-relaxed">
-                        {artist.description}
-                      </p>
-
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-white">
-                        <div>
-                          <span className="text-cyan-400 font-semibold">STAGE EXPERIENCE:</span>
-                          <span className="ml-2">LONDON, BERLIN, BARCELONA, IBIZA</span>
-                        </div>
-                        <div>
-                          <span className="text-cyan-400 font-semibold">FESTIVAL APPEARANCES:</span>
-                          <span className="ml-2">SONAR, ADE, CREAMFIELDS</span>
-                        </div>
-                        <div className="sm:col-span-2">
-                          <span className="text-cyan-400 font-semibold">COLLABORATIONS:</span>
-                          <span className="ml-2">SOLOMUN, BLACK COFFEE, ADRIATIQUE</span>
-                        </div>
-                      </div>
-
+                    {/* Actions Section */}
+                    <div className="mt-8">
                       {/* Actions */}
                       <div className="flex justify-end items-center pt-6 border-t border-cyan-400/20">
                         <div className="flex space-x-3">
