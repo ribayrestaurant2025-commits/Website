@@ -451,10 +451,10 @@ export default function Support() {
                     
                     <div className="space-y-4">
                       {[
-                        { label: "Equipment Availability", value: "99.9%" },
-                        { label: "Response Time", value: "<5min" },
-                        { label: "Client Satisfaction", value: "98%" },
-                        { label: "Technical Experts", value: "25+" },
+                        { label: "Best Equipment", value: "100%" },
+                        { label: "Special Equipment Packs", value: "6+" },
+                        { label: "Custom Solutions", value: "∞" },
+                        { label: "Any Scale", value: "from 20 to 1,000+ guests" },
                       ].map((item, index) => (
                         <div key={index} className="flex justify-between items-center">
                           <span className="text-gray-300">{item.label}</span>
@@ -485,9 +485,14 @@ export default function Support() {
                 Equipment Rental
               </span>
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Professional-grade DJ equipment for every occasion. From intimate gatherings to festival performances.
-            </p>
+            <div className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+              <p>
+                Choose your equipment - we'll handle delivery,
+                installation, and setup anywhere in Spain. Not sure what
+                to pick? Send us a request and we'll recommend the best
+                options for your venue, budget, and tech rider.
+              </p>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
