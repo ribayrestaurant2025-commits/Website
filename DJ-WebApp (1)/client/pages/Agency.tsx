@@ -810,12 +810,7 @@ export default function Agency() {
                       </div>
 
                       {/* Actions */}
-                      <div className="flex justify-between items-center pt-6 border-t border-cyan-400/20">
-                        <div className="flex space-x-4">
-                          <Instagram className="w-5 h-5 text-gray-400 hover:text-pink-400 cursor-pointer transition-colors" />
-                          <Video className="w-5 h-5 text-gray-400 hover:text-pink-600 cursor-pointer transition-colors" />
-                          <Youtube className="w-5 h-5 text-gray-400 hover:text-red-400 cursor-pointer transition-colors" />
-                        </div>
+                      <div className="flex justify-end items-center pt-6 border-t border-cyan-400/20">
                         <div className="flex space-x-3">
                           <Button
                             onClick={() => handleBookArtist(artist)}
