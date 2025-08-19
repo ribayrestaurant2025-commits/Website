@@ -738,6 +738,17 @@ export default function Agency() {
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-r lg:bg-gradient-to-r from-transparent to-black/60"></div>
+
+                    {/* Artist Name and Genre Overlay */}
+                    <div className="absolute bottom-4 left-4">
+                      <h3 className="text-2xl font-bold text-white mb-1">
+                        {artist.name}
+                      </h3>
+                      <p className="text-cyan-400 text-sm font-medium">
+                        {artist.genre}
+                      </p>
+                    </div>
+
                     <div className="absolute top-4 right-4">
                       <Badge className="bg-cyan-500/20 text-cyan-300 border-cyan-400/30">
                         <Users className="w-3 h-3 mr-1" />
