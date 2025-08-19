@@ -778,11 +778,12 @@ export default function Agency() {
                         </div>
                       </div>
 
-                      <div className="space-y-4">
-                        <p className="text-white text-sm leading-relaxed">
-                          Available for performances across Europe, the Middle East, Asia, and the Americas, with a dedicated audience in the UK, Spain, Germany, USA, and Brazil.
-                        </p>
-                      </div>
+                          <div className="flex items-center space-x-3">
+                            <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                            <span className="text-white text-sm font-medium">
+                              Available for performances worldwide
+                            </span>
+                          </div>
                     </div>
 
                     {/* Actions Section */}
