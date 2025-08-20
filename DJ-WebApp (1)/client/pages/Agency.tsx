@@ -817,6 +817,7 @@ export default function Agency() {
                             Book Artist
                           </Button>
                           <Button
+                            onClick={() => window.open("https://cdn.builder.io/o/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F68f5ed847f4142c7bb96a69b7772c573?alt=media&token=f079d1d1-3985-40db-a26a-bfc4e2bfd560&apiKey=bd4961aa8cc842b98de0c034994601b3", "_blank")}
                             className="bg-gray-900 border border-gray-700 text-gray-300 hover:bg-white hover:text-gray-900 hover:border-white font-semibold px-4 py-2 transition-all duration-300"
                           >
                             <Users className="w-4 h-4 mr-2" />
