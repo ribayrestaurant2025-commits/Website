@@ -600,20 +600,20 @@ export default function Support() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-4">Technical Excellence</h3>
+                  <h3 className="text-xl font-bold text-white mb-4">Flexible & Reliable</h3>
                 </div>
                 <div className="space-y-3">
                   <div className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-blue-400 rounded-full mt-2"></div>
-                    <span className="text-gray-300 text-sm">Premium sound systems with crystal-clear audio quality</span>
+                    <span className="text-gray-300 text-sm">Scalable - from intimate sets to large-scale festivals</span>
                   </div>
                   <div className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-blue-400 rounded-full mt-2"></div>
-                    <span className="text-gray-300 text-sm">Professional lighting rigs with dynamic effects</span>
+                    <span className="text-gray-300 text-sm">Single vendor for everything - lower risk and reliable deadlines</span>
                   </div>
                   <div className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-blue-400 rounded-full mt-2"></div>
-                    <span className="text-gray-300 text-sm">Latest DJ equipment and mixing consoles</span>
+                    <span className="text-gray-300 text-sm">Any format - indoor or outdoor, across Spain</span>
                   </div>
                 </div>
               </div>
@@ -626,20 +626,20 @@ export default function Support() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
                     </svg>
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-4">Full Service Support</h3>
+                  <h3 className="text-xl font-bold text-white mb-4">Professional & Transparent</h3>
                 </div>
                 <div className="space-y-3">
                   <div className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
-                    <span className="text-gray-300 text-sm">Complete logistics and venue coordination</span>
+                    <span className="text-gray-300 text-sm">No surprises - strictly by brief/tech rider</span>
                   </div>
                   <div className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
-                    <span className="text-gray-300 text-sm">On-site technical engineers and support staff</span>
+                    <span className="text-gray-300 text-sm">Fast setup, careful load-out - precise logistics and full day-of support</span>
                   </div>
                   <div className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
-                    <span className="text-gray-300 text-sm">24/7 emergency support during events</span>
+                    <span className="text-gray-300 text-sm">Transparent pricing - clear terms</span>
                   </div>
                 </div>
               </div>
