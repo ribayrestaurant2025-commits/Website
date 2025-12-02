@@ -40,6 +40,10 @@ import {
   Headphones,
   Volume2,
   Mic,
+  Sparkles,
+  Handshake,
+  Palette,
+  LifeBuoy,
 } from "lucide-react";
 
 interface CalendarEvent {
@@ -65,7 +69,7 @@ export default function Agency() {
     name: "",
     email: "",
     artistName: "",
-    genre: "",
+    phone: "",
     message: "",
   });
 
@@ -96,7 +100,7 @@ export default function Agency() {
       genre: "Progressive House",
       followers: "2.5M",
       image:
-        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F3283507611534baea0cc68af71a866b4?format=webp&width=800",
       description:
         "Chart-topping progressive house sensation with residencies at world's top clubs.",
       achievements: [
@@ -117,7 +121,7 @@ export default function Agency() {
       genre: "Bass / Dubstep",
       followers: "1.8M",
       image:
-        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F74674775b2ea452eac3becc85ecce77b?format=webp&width=800",
       description:
         "Underground bass legend pushing boundaries with innovative sound design.",
       achievements: [
@@ -138,7 +142,7 @@ export default function Agency() {
       genre: "Synthwave / Retrowave",
       followers: "3.2M",
       image:
-        "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2Fa7d80f9d0bf64468ac36a25f82e08b97?format=webp&width=800",
       description:
         "Retro-futuristic pioneer bringing 80s nostalgia to modern dance floors.",
       achievements: [
@@ -159,7 +163,7 @@ export default function Agency() {
       genre: "Techno / Minimal",
       followers: "1.5M",
       image:
-        "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F2445b17681b64f4a87f0f21e6fc70710?format=webp&width=800",
       description:
         "Berlin-based techno virtuoso crafting hypnotic journeys through sound.",
       achievements: [
@@ -180,7 +184,7 @@ export default function Agency() {
       genre: "Future Bass",
       followers: "2.1M",
       image:
-        "https://images.unsplash.com/photo-1601412436009-d964bd02edbc?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2Fd44c8d7caf054405be6d1ef50f72bd32?format=webp&width=800",
       description:
         "Melodic future bass artist creating emotional landscapes through music.",
       achievements: [
@@ -201,7 +205,7 @@ export default function Agency() {
       genre: "Cyberpunk / Industrial",
       followers: "900K",
       image:
-        "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&h=400&fit=crop",
+        "https://cdn.builder.io/api/v1/image/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F3283507611534baea0cc68af71a866b4?format=webp&width=800",
       description:
         "Cyberpunk visionary merging industrial beats with futuristic aesthetics.",
       achievements: [
@@ -222,19 +226,19 @@ export default function Agency() {
       title: "Your Art is Our Priority",
       description:
         "We create conditions that help artists grow, expand their reach, and achieve career goals faster.",
-      icon: TrendingUp,
+      icon: Sparkles,
     },
     {
       title: "Open Partnership",
       description:
         "Clear terms and honest agreements so you always know where you stand.",
-      icon: Globe,
+      icon: Handshake,
     },
     {
       title: "Creative Collaborations",
       description:
         "Work with top musicians and labels to create unique content and unforgettable performances.",
-      icon: Heart,
+      icon: Palette,
     },
     {
       title: "Your Music, Your Vision",
@@ -252,7 +256,7 @@ export default function Agency() {
       title: "Reliable Support",
       description:
         "We're with you at every step - from negotiations to stepping on stage.",
-      icon: Award,
+      icon: LifeBuoy,
     },
   ];
 
@@ -725,15 +729,26 @@ export default function Agency() {
                 className="bg-black/90 backdrop-blur-xl border-white/10 overflow-hidden group hover:bg-black/95 transition-all duration-500"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
-                <div className="flex flex-col lg:flex-row min-h-[400px]">
+                <div className="flex flex-col lg:flex-row min-h-[280px]">
                   {/* Image Section */}
-                  <div className="relative lg:w-1/2 h-64 lg:h-auto">
+                  <div className="relative lg:w-1/3 h-48 lg:h-auto">
                     <img
                       src={artist.image}
                       alt={artist.name}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-r lg:bg-gradient-to-r from-transparent to-black/60"></div>
+
+                    {/* Artist Name and Genre Overlay */}
+                    <div className="absolute bottom-4 left-4">
+                      <h3 className="text-2xl font-bold text-white mb-1">
+                        {artist.name}
+                      </h3>
+                      <p className="text-cyan-400 text-sm font-medium">
+                        {artist.genre}
+                      </p>
+                    </div>
+
                     <div className="absolute top-4 right-4">
                       <Badge className="bg-cyan-500/20 text-cyan-300 border-cyan-400/30">
                         <Users className="w-3 h-3 mr-1" />
@@ -743,12 +758,19 @@ export default function Agency() {
                   </div>
 
                   {/* Content Section */}
-                  <div className="lg:w-1/2 p-8 flex flex-col justify-between">
+                  <div className="lg:w-2/3 p-6 flex flex-col justify-between">
+                    {/* Artist Description */}
+                    <div className="mb-6">
+                      <p className="text-gray-300 text-sm leading-relaxed">
+                        {artist.description}
+                      </p>
+                    </div>
+
                     {/* Career Milestones Section */}
                     <div className="space-y-6">
                       <div>
-                        <h2 className="text-3xl font-bold text-cyan-400 mb-2 tracking-wider">
-                          CAREER MILESTONES
+                        <h2 className="text-3xl font-bold text-cyan-400 mb-4 tracking-wider">
+                          ACHIEVEMENTS
                         </h2>
                         <div className="space-y-3">
                           {artist.achievements.map((achievement, idx) => (
@@ -774,51 +796,34 @@ export default function Agency() {
                         </div>
                       </div>
 
-                      <div className="space-y-4">
-                        <p className="text-white text-sm leading-relaxed">
-                          Available for performances across Europe, the Middle East, Asia, and the Americas, with a dedicated audience in the UK, Spain, Germany, USA, and Brazil.
-                        </p>
-                      </div>
+                          <div className="flex items-center space-x-3">
+                            <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                            <span className="text-white text-sm font-medium">
+                              Available for performances worldwide
+                            </span>
+                          </div>
                     </div>
 
-                    {/* About Section */}
-                    <div className="space-y-4 mt-8">
-                      <h3 className="text-xl font-bold text-cyan-400 tracking-wider">
-                        ABOUT THE ARTIST
-                      </h3>
-                      <p className="text-white text-sm leading-relaxed">
-                        {artist.description}
-                      </p>
-
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-white">
-                        <div>
-                          <span className="text-cyan-400 font-semibold">STAGE EXPERIENCE:</span>
-                          <span className="ml-2">LONDON, BERLIN, BARCELONA, IBIZA</span>
-                        </div>
-                        <div>
-                          <span className="text-cyan-400 font-semibold">FESTIVAL APPEARANCES:</span>
-                          <span className="ml-2">SONAR, ADE, CREAMFIELDS</span>
-                        </div>
-                        <div className="sm:col-span-2">
-                          <span className="text-cyan-400 font-semibold">COLLABORATIONS:</span>
-                          <span className="ml-2">SOLOMUN, BLACK COFFEE, ADRIATIQUE</span>
-                        </div>
-                      </div>
-
+                    {/* Actions Section */}
+                    <div className="mt-8">
                       {/* Actions */}
-                      <div className="flex justify-between items-center pt-6 border-t border-cyan-400/20">
-                        <div className="flex space-x-4">
-                          <Instagram className="w-5 h-5 text-gray-400 hover:text-pink-400 cursor-pointer transition-colors" />
-                          <Video className="w-5 h-5 text-gray-400 hover:text-pink-600 cursor-pointer transition-colors" />
-                          <Youtube className="w-5 h-5 text-gray-400 hover:text-red-400 cursor-pointer transition-colors" />
+                      <div className="flex justify-end items-center pt-6 border-t border-cyan-400/20">
+                        <div className="flex space-x-3">
+                          <Button
+                            onClick={() => handleBookArtist(artist)}
+                            className="bg-gradient-to-r from-cyan-500 to-purple-600 text-white hover:from-cyan-600 hover:to-purple-700 font-semibold px-4 py-2"
+                          >
+                            <CalendarIcon className="w-4 h-4 mr-2" />
+                            Book Artist
+                          </Button>
+                          <Button
+                            onClick={() => window.open("https://cdn.builder.io/o/assets%2Fbd4961aa8cc842b98de0c034994601b3%2F68f5ed847f4142c7bb96a69b7772c573?alt=media&token=f079d1d1-3985-40db-a26a-bfc4e2bfd560&apiKey=bd4961aa8cc842b98de0c034994601b3", "_blank")}
+                            className="bg-gray-900 border border-gray-700 text-gray-300 hover:bg-white hover:text-gray-900 hover:border-white font-semibold px-4 py-2 transition-all duration-300"
+                          >
+                            <Users className="w-4 h-4 mr-2" />
+                            Join Roster
+                          </Button>
                         </div>
-                        <Button
-                          onClick={() => handleBookArtist(artist)}
-                          className="bg-gradient-to-r from-cyan-500 to-purple-600 text-white hover:from-cyan-600 hover:to-purple-700 font-semibold px-6 py-2"
-                        >
-                          <CalendarIcon className="w-4 h-4 mr-2" />
-                          Book Artist
-                        </Button>
                       </div>
                     </div>
                   </div>
@@ -827,37 +832,6 @@ export default function Agency() {
             ))}
           </div>
 
-          {/* Join Our Roster Button */}
-          <div className="text-center mt-16">
-            <Button
-              size="lg"
-              className="group relative overflow-hidden bg-gradient-to-r from-cyan-500 via-purple-600 to-pink-600 text-white hover:from-cyan-600 hover:via-purple-700 hover:to-pink-700 font-bold text-lg px-12 py-4 rounded-2xl shadow-2xl transform hover:scale-105 transition-all duration-500 animate-pulse hover:animate-none"
-            >
-              {/* Animated background effect */}
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-
-              {/* Sparkle effects */}
-              <div className="absolute inset-0 overflow-hidden">
-                <div className="absolute top-1 left-1/4 w-1 h-1 bg-white rounded-full animate-ping opacity-60"></div>
-                <div className="absolute top-3 right-1/3 w-0.5 h-0.5 bg-cyan-200 rounded-full animate-pulse opacity-80" style={{ animationDelay: '0.5s' }}></div>
-                <div className="absolute bottom-2 left-1/3 w-1.5 h-1.5 bg-pink-200 rounded-full animate-bounce opacity-40" style={{ animationDelay: '1s' }}></div>
-                <div className="absolute bottom-1 right-1/4 w-0.5 h-0.5 bg-purple-200 rounded-full animate-ping opacity-70" style={{ animationDelay: '1.5s' }}></div>
-              </div>
-
-              {/* Button text */}
-              <span className="relative z-10 flex items-center space-x-3">
-                <span>Join Our Roster</span>
-                <ArrowRight className="w-6 h-6 group-hover:translate-x-2 transition-transform duration-300" />
-              </span>
-
-              {/* Glow effect */}
-              <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-cyan-500/50 via-purple-600/50 to-pink-600/50 blur-xl group-hover:blur-2xl transition-all duration-500 -z-10"></div>
-            </Button>
-
-            <p className="text-gray-400 text-sm mt-4 animate-bounce">
-              Ready to take your career to the next level?
-            </p>
-          </div>
         </div>
       </section>
 
@@ -917,6 +891,77 @@ export default function Agency() {
             ))}
           </div>
 
+          {/* Legendary Text Block */}
+          <div className="max-w-6xl mx-auto mb-16">
+            <Card className="bg-gradient-to-br from-black/80 via-gray-900/90 to-black/80 backdrop-blur-xl border border-cyan-400/20 shadow-2xl shadow-cyan-500/10 overflow-hidden relative">
+              {/* Animated background elements */}
+              <div className="absolute inset-0 overflow-hidden">
+                <div className="absolute top-10 left-10 w-32 h-32 bg-gradient-to-br from-cyan-500/20 to-purple-500/20 rounded-full blur-xl animate-pulse"></div>
+                <div className="absolute bottom-10 right-10 w-40 h-40 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-full blur-xl animate-pulse" style={{ animationDelay: '1s' }}></div>
+                <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-gradient-to-br from-cyan-400/10 to-purple-400/10 rounded-full blur-2xl"></div>
+              </div>
+
+              {/* Glowing border effect */}
+              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/30 via-purple-500/30 to-pink-500/30 p-[1px] rounded-lg">
+                <div className="w-full h-full bg-gradient-to-br from-black/90 via-gray-900/95 to-black/90 rounded-lg"></div>
+              </div>
+
+              <CardContent className="relative p-8 lg:p-12 text-center">
+                <div className="space-y-6">
+                  {/* Main Header */}
+                  <h2 className="text-4xl lg:text-6xl font-bold bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400 bg-clip-text text-transparent leading-tight">
+                    We don't just book gigs - we create legends!
+                  </h2>
+
+                  {/* Decorative elements */}
+                  <div className="flex items-center justify-center space-x-4 my-8">
+                    <div className="w-16 h-[2px] bg-gradient-to-r from-transparent to-cyan-400"></div>
+                    <div className="w-4 h-4 bg-gradient-to-br from-cyan-400 to-purple-500 rounded-full animate-spin"></div>
+                    <div className="w-24 h-[2px] bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400"></div>
+                    <div className="w-4 h-4 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full animate-spin" style={{ animationDirection: 'reverse', animationDelay: '0.5s' }}></div>
+                    <div className="w-16 h-[2px] bg-gradient-to-r from-pink-400 to-transparent"></div>
+                  </div>
+
+                  {/* Content Text */}
+                  <div className="max-w-4xl mx-auto text-gray-200 text-lg lg:text-xl leading-relaxed space-y-6">
+                    <p className="group">
+                      <span className="inline-block transform group-hover:scale-105 transition-transform duration-300">
+                        <strong className="text-cyan-400 font-bold">RANDOBA</strong> is more than booking and gig hunting. We guide DJs from their first local sets to headlining major festivals.
+                      </span>
+                    </p>
+
+                    <p className="group">
+                      <span className="inline-block transform group-hover:scale-105 transition-transform duration-300">
+                        Struggling to break into bigger stages? We connect you to <strong className="text-purple-400">prestigious clubs, festivals, and premium events</strong> where top-tier artists perform.
+                      </span>
+                    </p>
+
+                    <p className="group">
+                      <span className="inline-block transform group-hover:scale-105 transition-transform duration-300">
+                        Your tracks aren't getting noticed? We turn your style into a <strong className="text-pink-400">powerful brand</strong> and promote it across social media so you're seen and heard.
+                      </span>
+                    </p>
+
+                    <p className="group">
+                      <span className="inline-block transform group-hover:scale-105 transition-transform duration-300">
+                        No stable gigs or income? We take care of <strong className="text-cyan-400">booking, strategy, and full-scale artist management</strong> so your music brings both recognition and profit.
+                      </span>
+                    </p>
+                  </div>
+
+                  {/* Bottom accent */}
+                  <div className="pt-8">
+                    <div className="flex items-center justify-center space-x-2">
+                      <div className="w-2 h-2 bg-cyan-400 rounded-full animate-bounce"></div>
+                      <div className="w-2 h-2 bg-purple-400 rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
+                      <div className="w-2 h-2 bg-pink-400 rounded-full animate-bounce" style={{ animationDelay: '0.4s' }}></div>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
           {/* Partnership Request Form */}
           <div className="max-w-4xl mx-auto">
             <Card className="bg-white/5 backdrop-blur-sm border border-white/10 shadow-2xl shadow-black/50 overflow-hidden">
@@ -926,10 +971,15 @@ export default function Agency() {
                   <h3 className="text-3xl font-bold mb-4">
                     Join the RANDOBA Family
                   </h3>
-                  <p className="text-xl opacity-90">
-                    Ready to take your career to the next level? Let's create
-                    something extraordinary together.
-                  </p>
+                  <div className="text-xl opacity-90">
+                    <p>
+                      Looking for bigger stages, higher fees, and
+                      greater recognition?{" "}
+                    </p>
+                    <p>
+                      Apply now - and receive your custom career growth
+                    </p>
+                  </div>
                 </div>
               </div>
 
@@ -993,29 +1043,29 @@ export default function Agency() {
                     </div>
                     <div>
                       <label className="block text-sm font-semibold text-gray-200 mb-2">
-                        Primary Genre *
+                        Phone Number *
                       </label>
                       <Input
+                        type="tel"
                         required
-                        value={formData.genre}
+                        value={formData.phone}
                         onChange={(e) =>
                           setFormData((prev) => ({
                             ...prev,
-                            genre: e.target.value,
+                            phone: e.target.value,
                           }))
                         }
                         className="bg-white/5 border-white/20 text-white placeholder-gray-400 focus:border-cyan-400 focus:ring-cyan-400/50"
-                        placeholder="e.g. Progressive House, Techno"
+                        placeholder="+1 (555) 123-4567"
                       />
                     </div>
                   </div>
 
                   <div>
                     <label className="block text-sm font-semibold text-gray-200 mb-2">
-                      Tell Us About Yourself *
+                      Tell Us About Yourself
                     </label>
                     <Textarea
-                      required
                       rows={6}
                       value={formData.message}
                       onChange={(e) =>
@@ -1047,293 +1097,6 @@ export default function Agency() {
         </div>
       </section>
 
-      {/* Events Calendar Section */}
-      <section className="py-16 lg:py-20 bg-gradient-to-br from-gray-900 via-black to-gray-800 relative overflow-hidden">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-8 lg:mb-12">
-            <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-white">
-              Book Your{" "}
-              <span className="bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent underline decoration-2 md:decoration-4 underline-offset-4 md:underline-offset-8">
-                Next Event
-              </span>
-            </h2>
-            <p className="text-base sm:text-lg text-gray-300 max-w-xl mx-auto">
-              Click on any date to book an artist for your event. Tap existing events to see workshop details.
-            </p>
-          </div>
-
-          {/* Calendar */}
-          <div className="max-w-4xl mx-auto">
-            <Card className="bg-white/5 backdrop-blur-xl border-white/10 shadow-2xl overflow-hidden">
-              <CardHeader className="p-4 lg:p-6">
-                <div className="flex items-center justify-between">
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    onClick={() => navigateMonth("prev")}
-                    className="border-white/20 text-white hover:bg-white/10 p-2"
-                  >
-                    <ChevronLeft className="w-4 h-4" />
-                  </Button>
-
-                  <CardTitle className="text-lg sm:text-xl lg:text-2xl font-bold text-center text-white">
-                    {monthNames[currentDate.getMonth()]}{" "}
-                    {currentDate.getFullYear()}
-                  </CardTitle>
-
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    onClick={() => navigateMonth("next")}
-                    className="border-white/20 text-white hover:bg-white/10 p-2"
-                  >
-                    <ChevronRight className="w-4 h-4" />
-                  </Button>
-                </div>
-              </CardHeader>
-
-              <CardContent className="p-0 overflow-x-auto">
-                {/* Day Headers */}
-                <div className="grid grid-cols-7 border-b border-white/20 min-w-full">
-                  {dayNames.map((day) => (
-                    <div
-                      key={day}
-                      className="p-2 sm:p-4 text-center font-semibold text-white border-r border-white/20 last:border-r-0 text-xs sm:text-sm"
-                    >
-                      <span className="hidden sm:inline">{day}</span>
-                      <span className="sm:hidden">{day.substring(0, 1)}</span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Calendar Days */}
-                <div className="grid grid-cols-7 min-w-full">
-                  {/* Empty cells for days before month starts */}
-                  {Array.from({ length: firstDay }, (_, index) => (
-                    <div
-                      key={`empty-${index}`}
-                      className="h-16 sm:h-20 lg:h-24 border-r border-b border-white/20 last:border-r-0"
-                    ></div>
-                  ))}
-
-                  {/* Days of the month */}
-                  {Array.from({ length: daysInMonth }, (_, index) => {
-                    const day = index + 1;
-                    const cellDate = new Date(
-                      currentDate.getFullYear(),
-                      currentDate.getMonth(),
-                      day,
-                    );
-                    const dayEvents = getEventsForDate(cellDate);
-                    const isToday =
-                      cellDate.toDateString() === new Date().toDateString();
-
-                    return (
-                      <div
-                        key={day}
-                        className={`h-16 sm:h-20 lg:h-24 border-r border-b border-white/20 last:border-r-0 p-1 sm:p-2 relative overflow-hidden hover:bg-white/10 transition-colors cursor-pointer ${
-                          isToday ? "bg-cyan-500/20" : ""
-                        }`}
-                        onClick={() => handleDateClick(cellDate)}
-                      >
-                        <div
-                          className={`text-xs sm:text-sm font-medium mb-1 ${isToday ? "text-cyan-400 font-bold" : "text-white"}`}
-                        >
-                          {day}
-                        </div>
-
-                        <div className="space-y-1">
-                          {dayEvents
-                            .slice(0, window.innerWidth < 640 ? 1 : 3)
-                            .map((event, eventIndex) => (
-                              <div
-                                key={event.id}
-                                className={`text-xs p-1 rounded cursor-pointer transition-all hover:scale-105 border-l-2 ${getCategoryColor(event.category)} ${getLevelColor(event.level)} bg-black/80 text-white truncate`}
-                                onMouseEnter={(e) => handleEventHover(event, e)}
-                                onMouseLeave={handleEventLeave}
-                                onMouseMove={(e) =>
-                                  setHoverPosition({
-                                    x: e.clientX,
-                                    y: e.clientY,
-                                  })
-                                }
-                                onClick={(e) => {
-                                  e.stopPropagation();
-                                  handleEventHover(event, e);
-                                }}
-                              >
-                                <div className="flex items-center space-x-1">
-                                  <span className="hidden sm:inline">
-                                    {getCategoryIcon(event.category)}
-                                  </span>
-                                  <span className="truncate text-xs">
-                                    {event.title}
-                                  </span>
-                                </div>
-                              </div>
-                            ))}
-
-                          {dayEvents.length >
-                            (window.innerWidth < 640 ? 1 : 3) && (
-                            <div className="text-xs text-cyan-400 font-medium">
-                              +
-                              {dayEvents.length -
-                                (window.innerWidth < 640 ? 1 : 3)}{" "}
-                              more
-                            </div>
-                          )}
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Legend */}
-            <div className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4">
-              {["Workshop", "Masterclass", "Live Event", "Course"].map(
-                (category) => (
-                  <div key={category} className="flex items-center space-x-2">
-                    <div
-                      className={`w-4 h-4 rounded ${getCategoryColor(category)}`}
-                    ></div>
-                    <span className="text-sm text-gray-300">{category}</span>
-                  </div>
-                ),
-              )}
-            </div>
-          </div>
-
-          {/* Hover Tooltip */}
-          {hoveredEvent && (
-            <div
-              className="fixed z-50 bg-gray-900/95 backdrop-blur-sm border border-white/20 rounded-lg p-4 shadow-2xl max-w-xs"
-              style={{
-                left: `${hoverPosition.x + 10}px`,
-                top: `${hoverPosition.y - 100}px`,
-                transform:
-                  hoverPosition.x > window.innerWidth - 300
-                    ? "translateX(-100%)"
-                    : "none",
-              }}
-              onMouseEnter={handleTooltipEnter}
-              onMouseLeave={handleTooltipLeave}
-            >
-              <div className="space-y-2">
-                <div className="flex items-center justify-between">
-                  <Badge className="bg-white/10 text-cyan-300 border-cyan-400/30">
-                    {getCategoryIcon(hoveredEvent.category)}
-                    <span className="ml-1">{hoveredEvent.category}</span>
-                  </Badge>
-                  <Badge
-                    className={`${
-                      hoveredEvent.level === "Beginner"
-                        ? "bg-green-50 text-green-600 border-green-200"
-                        : hoveredEvent.level === "Intermediate"
-                          ? "bg-yellow-50 text-yellow-600 border-yellow-200"
-                          : "bg-red-50 text-red-600 border-red-200"
-                    }`}
-                  >
-                    {hoveredEvent.level}
-                  </Badge>
-                </div>
-
-                <h3 className="font-bold text-white">{hoveredEvent.title}</h3>
-                <p className="text-sm text-gray-300">
-                  with {hoveredEvent.instructor}
-                </p>
-
-                <div className="space-y-1 text-xs">
-                  <div className="flex items-center text-gray-300">
-                    <Clock className="w-3 h-3 mr-2 text-cyan-400" />
-                    {hoveredEvent.time} • {hoveredEvent.duration}
-                  </div>
-                  <div className="flex items-center text-gray-300">
-                    <MapPin className="w-3 h-3 mr-2 text-cyan-400" />
-                    {hoveredEvent.location}
-                  </div>
-                  <div className="flex items-center text-gray-300">
-                    <Users className="w-3 h-3 mr-2 text-cyan-400" />
-                    {hoveredEvent.spotsLeft} spots left
-                  </div>
-                  <div className="flex items-center justify-between pt-2">
-                    <div className="flex items-center space-x-1">
-                      <Star className="w-3 h-3 fill-yellow-400 text-yellow-400" />
-                      <span className="text-xs text-white">
-                        {hoveredEvent.rating}
-                      </span>
-                    </div>
-                    <span className="font-bold text-cyan-400">
-                      ${hoveredEvent.price}
-                    </span>
-                  </div>
-                </div>
-
-                <Button
-                  size="sm"
-                  className="w-full bg-gradient-to-r from-cyan-500 to-purple-600 text-white hover:from-cyan-600 hover:to-purple-700 font-semibold text-xs"
-                  onClick={() => handleBookEvent(hoveredEvent)}
-                >
-                  Book Now
-                </Button>
-              </div>
-            </div>
-          )}
-
-          {/* Booking Modal */}
-          <BookingModal
-            isOpen={bookingModalOpen}
-            onClose={() => setBookingModalOpen(false)}
-            item={
-              selectedBookingEvent
-                ? {
-                    id: selectedBookingEvent.id,
-                    title: selectedBookingEvent.title,
-                    instructor: selectedBookingEvent.instructor,
-                    date: selectedBookingEvent.date.toLocaleDateString(
-                      "en-US",
-                      {
-                        weekday: "long",
-                        year: "numeric",
-                        month: "long",
-                        day: "numeric",
-                      },
-                    ),
-                    time: selectedBookingEvent.time,
-                    duration: selectedBookingEvent.duration,
-                    location: selectedBookingEvent.location,
-                    price: selectedBookingEvent.price,
-                    type: "event",
-                  }
-                : null
-            }
-          />
-
-          {/* Artist Selection Modal */}
-          <ArtistSelectionModal
-            isOpen={artistSelectionModalOpen}
-            onClose={() => {
-              setArtistSelectionModalOpen(false);
-              setSelectedDate(null);
-            }}
-            onSelectArtist={handleArtistSelection}
-            selectedDate={selectedDate}
-            artists={artists}
-          />
-
-          {/* Artist Booking Modal */}
-          <ArtistBookingModal
-            isOpen={artistBookingModalOpen}
-            onClose={() => {
-              setArtistBookingModalOpen(false);
-              setSelectedDate(null);
-            }}
-            artist={selectedArtist}
-            preSelectedDate={selectedDate}
-          />
-        </div>
-      </section>
     </div>
   );
 }

@@ -153,36 +153,36 @@ export default function Support() {
   const equipmentPacks = [
     {
       id: "starter-dj",
-      name: "Starter DJ Pack",
+      name: "Turnkey DJ Setup Rental",
       price: 280,
       period: "per day",
       originalPrice: 340,
-      description: "Perfect for small venues and private parties. Everything you need to get started.",
-      equipment: ["2x Pioneer CDJ-3000", "1x Pioneer DJM-900NXS2", "1x Monitor Speakers", "All Cables"],
+      description: "Flagship Pioneer rig with rock-solid sound and balanced lighting. We handle delivery and on-site setup. You play - we'll make sure it sounds flawless.",
+      equipment: ["Pioneer DJ (CDJ-3000, XDJ-AZ, DJM V10, A9)", "Sound & lighting", "Technician available on request", "Flexible rentals: by the day, night, or hour"],
       features: ["Setup Included", "Basic Lighting", "Technical Support", "Insurance Covered"],
       image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop",
       popular: false
     },
     {
       id: "professional-setup",
-      name: "Professional Setup",
+      name: "Sound & Lighting for Events",
       price: 450,
       period: "per day",
       originalPrice: 580,
-      description: "Complete professional setup for medium to large events and venues.",
-      equipment: ["2x Pioneer CDJ-3000", "1x Pioneer DJM-900NXS2", "2x RCF HDL 20-A", "LED Lighting Pack", "2x Shure SM58"],
+      description: "A balanced mix of clean sound and expressive lighting tailored to your format and run-of-show. Any scale - from intimate house parties to full festivals.",
+      equipment: ["Lighting design", "PA for 20 to 500+ guests", "Delivery, installation, teardown", "Lighting/sound engineer (optional)"],
       features: ["Professional Setup", "Advanced Lighting", "Full Technical Support", "Backup Equipment"],
       image: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&h=400&fit=crop",
       popular: true
     },
     {
       id: "festival-grade",
-      name: "Festival Grade Pack",
+      name: "Dedicated DJ Package",
       price: 800,
       period: "per day",
       originalPrice: 1100,
-      description: "Premium festival-grade equipment for large-scale events and professional performances.",
-      equipment: ["4x Pioneer CDJ-3000", "2x Pioneer DJM-900NXS2", "4x RCF HDL 20-A", "Professional Lighting Rig", "Wireless Mic System", "DJ Booth"],
+      description: "Everything you need for a confident, seamless set: a reliable DJ system, accurate monitor speakers, and fast setup. Demo before booking, plus delivery and hookup.",
+      equipment: ["DJ system (CDJ-3000 + DJM V10, A9, Opus, AZ)", "Monitor speakers", "Pre-booking demo available", "Delivery & setup"],
       features: ["Festival Setup Team", "24/7 Technical Support", "Backup Systems", "Insurance & Security"],
       image: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&h=400&fit=crop",
       popular: false
@@ -390,10 +390,15 @@ export default function Support() {
                     <br />
                     <span className="text-white">Support Hub</span>
                   </h1>
-                  <p className="text-xl text-gray-200 max-w-lg leading-relaxed">
-                    Premium DJ equipment rental and expert technical support services. 
-                    Everything you need for flawless performances and unforgettable events.
-                  </p>
+                  <div className="text-xl text-gray-200 max-w-lg leading-relaxed">
+                    <p>
+                      RANDOBA is your technical production partner in
+                      Spain. Pristine sound, flawless lighting, high-end
+                      DJ setups, precise logistics, and tailored
+                      solutions at any scale. We'll get your event
+                      running at full power.
+                    </p>
+                  </div>
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-4">
@@ -446,10 +451,10 @@ export default function Support() {
                     
                     <div className="space-y-4">
                       {[
-                        { label: "Equipment Availability", value: "99.9%" },
-                        { label: "Response Time", value: "<5min" },
-                        { label: "Client Satisfaction", value: "98%" },
-                        { label: "Technical Experts", value: "25+" },
+                        { label: "Best Equipment", value: "100%" },
+                        { label: "Special Equipment Packs", value: "6+" },
+                        { label: "Custom Solutions", value: "∞" },
+                        { label: "Any Scale", value: "from 20 to 1,000+ guests" },
                       ].map((item, index) => (
                         <div key={index} className="flex justify-between items-center">
                           <span className="text-gray-300">{item.label}</span>
@@ -475,14 +480,19 @@ export default function Support() {
         <div className="container mx-auto px-4 relative">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-              Premium{" "}
               <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
                 Equipment Rental
               </span>
+              {" "}- Everything For a Flawless Event
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Professional-grade DJ equipment for every occasion. From intimate gatherings to festival performances.
-            </p>
+            <div className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+              <p>
+                Choose your equipment - we'll handle delivery,
+                installation, and setup anywhere in Spain. Not sure what
+                to pick? Send us a request and we'll recommend the best
+                options for your venue, budget, and tech rider.
+              </p>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -563,14 +573,61 @@ export default function Support() {
         <div className="container mx-auto px-4 relative">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold mb-6 text-white">
-              Complete{" "}
               <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-                Equipment Packs
+                DJ • Concert • Event
               </span>
+              {" "}| Pro Equipment Packages for Any Format
             </h2>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-              Curated equipment packages for every scale of event. Save time and money with our complete solutions.
-            </p>
+            <div className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+              <p>
+                Need a big impact without the coordination headache?
+                Choose our ready-to-go packages - sound, lighting, and
+                special effects - tailored to your format and guest
+                count. We scale and fine-tune everything to your venue,
+                concept, and timeline. We follow your brief and tech
+                rider, and we handle logistics, installation, and
+                on-site engineering support.
+              </p>
+            </div>
+
+            {/* Modern Feature Cards */}
+            <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-12 mb-16">
+              {/* Card 1 - Technical Excellence */}
+              <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-xl rounded-2xl p-8 border border-white/20 hover:border-white/30 transition-all duration-300 group">
+                <div className="space-y-3">
+                  <div className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-blue-400 rounded-full mt-2"></div>
+                    <span className="text-gray-300 text-sm">Scalable - from intimate sets to large-scale festivals</span>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-blue-400 rounded-full mt-2"></div>
+                    <span className="text-gray-300 text-sm">Single vendor for everything - lower risk and reliable deadlines</span>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-blue-400 rounded-full mt-2"></div>
+                    <span className="text-gray-300 text-sm">Any format - indoor or outdoor, across Spain</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Card 2 */}
+              <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-xl rounded-2xl p-8 border border-white/20 hover:border-white/30 transition-all duration-300 group">
+                <div className="space-y-3">
+                  <div className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
+                    <span className="text-gray-300 text-sm">No surprises - strictly by brief/tech rider</span>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
+                    <span className="text-gray-300 text-sm">Fast setup, careful load-out - precise logistics and full day-of support</span>
+                  </div>
+                  <div className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full mt-2"></div>
+                    <span className="text-gray-300 text-sm">Transparent pricing - clear terms</span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
